@@ -19,16 +19,13 @@ author_profile: true
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; *Under Revision.*
 
 
-
 ## Accepted Manuscripts
 
-- Additive Fréchet Regression for Random Objects. [\[paper\]](https://imstat.org/journals-and-publications/annals-of-statistics/annals-of-statistics-future-papers/)
+- Additive Fréchet Regression for Random Objects. [\[paper\]](https://projecteuclid.org/journals/annals-of-statistics/volume-54/issue-6/Additive-Fr%c3%a9chet-regression-for-random-objects/10.1214/26-AOS2684.full)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Changwon Choi\*, **Wookyeong Song**\*, Hans-Georg Müller and Byeong U. Park. \*Equal Contribution
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; *The Annals of Statistics,* (2026).
-
-
 
 - Non‑Euclidean Data Analysis With Metric Statistics. [\[paper\]](https://hdsr.mitpress.mit.edu/pub/fi0cphkz/release/1)[\[code\]](https://github.com/wookyeongSong/HDSR_Metric_Statistics)
 
